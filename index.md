@@ -11,5 +11,6 @@ Privacy policies for Android apps by 3001ssw.
 | --- | --- |
 | Wakely | [한국어 · English · 简体中文](wakely/) |
 | Lock & Live | [한국어 · English · 简体中文](LockNLive/) |
+| MediaNook | [한국어 · English · 简体中文](medianook/) |
 
 문의 / Contact: 3001snj@gmail.com
