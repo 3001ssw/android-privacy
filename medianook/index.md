@@ -11,7 +11,7 @@ lang: ko
 
 ## 한국어 {#ko}
 
-**시행일: 2026년 11월 4일**
+**시행일: 2026년 11월 17일**
 
 MediaNook(이하 "앱", 홈 화면 이름은 "계산기")은 실제로 계산되는 계산기 화면 안에 사진·동영상 보관함을 둔 안드로이드 앱입니다. 사용자가 고른 사진·동영상을 갤러리에서 옮겨 기기 안에 암호화해 보관합니다. 이 방침은 앱이 어떤 정보를 다루는지 설명합니다.
 
@@ -20,6 +20,7 @@ MediaNook(이하 "앱", 홈 화면 이름은 "계산기")은 실제로 계산되
 - 앱은 **인터넷 권한이 없어** 어떤 정보도 기기 밖으로 보내지 않습니다.
 - 회원가입·로그인이 없고, 광고·분석 도구나 결제를 쓰지 않습니다.
 - 개발자는 사용자의 사진·동영상, 비밀 숫자·PIN·패턴, 침입자 사진을 받거나 볼 수 없습니다.
+- 지문으로 열기를 켜도 지문은 휴대폰이 직접 확인하며, 앱은 지문 정보를 받거나 저장하지 않습니다.
 
 ### 2. 기기 안에만 저장되는 정보
 
@@ -43,6 +44,7 @@ SD 카드에 저장하도록 만든 폴더는 원본 파일만 SD 카드의 앱 
 | 미디어 관리 (선택, Android 12 이상) | 사용자가 '확인 없이 숨기기'를 켰을 때, 원본을 지울 때마다 확인창이 뜨지 않게 하기 위해 |
 | 카메라 (선택) | 사용자가 '침입자 사진 찍기'를 켰을 때, 잠금을 여러 번 틀리면 전면 카메라로 한 장 찍기 위해. 사진은 기기 안에만 암호화해 저장합니다 |
 | 통화 리디렉션 앱 역할 (선택, Android 10 이상) | 사용자가 '전화 걸어서 열기'를 켰을 때, 전화 앱에서 비밀 숫자로 걸면 그 통화를 취소하고 앱을 열기 위해. 거는 번호는 기기 안에서 비밀 숫자와 비교만 하고 저장하거나 보내지 않으며, 다른 번호의 통화는 그대로 걸립니다 |
+| 생체 인식 (선택, Android 11 이상) | 사용자가 '지문으로 열기'를 켰을 때, 잠금 화면에서 휴대폰의 지문 확인 창을 띄우기 위해. 휴대폰이 맞는지만 알려 주며 앱은 지문 정보를 받지 않습니다 |
 
 ### 4. 제3자 제공
 
@@ -64,7 +66,7 @@ SD 카드에 저장하도록 만든 폴더는 원본 파일만 SD 카드의 앱 
 
 ## English {#en}
 
-**Effective date: November 4, 2026**
+**Effective date: November 17, 2026**
 
 MediaNook ("the app", shown on the home screen as "Calculator") is an Android app with a photo and video vault inside a working calculator. It moves the photos and videos you choose out of your gallery and keeps them encrypted on your device. This policy explains what information the app handles.
 
@@ -73,6 +75,7 @@ MediaNook ("the app", shown on the home screen as "Calculator") is an Android ap
 - The app has **no internet permission** and sends no information off your device.
 - There is no sign-up or login, and the app uses no ads, analytics tools, or payments.
 - The developer cannot receive or view your photos, videos, secret number, PIN, pattern, or intruder photos.
+- If you turn on fingerprint unlock, your phone checks the fingerprint itself; the app never receives or stores fingerprint data.
 
 ### 2. Information stored only on your device
 
@@ -96,6 +99,7 @@ For folders you choose to keep on an SD card, only the original files are stored
 | Media management (optional, Android 12 and above) | When you turn on "Hide without confirmation", so no confirmation appears each time an original is deleted |
 | Camera (optional) | When you turn on "Intruder photos", to take one photo with the front camera after several wrong attempts. Photos are stored only on the device, encrypted |
 | Call redirection app role (optional, Android 10 and above) | When you turn on "Open by phone call", to cancel a call to your secret number from the phone app and open the app instead. The dialed number is only compared with your secret number on the device and is never stored or sent; calls to other numbers go through as usual |
+| Biometrics (optional, Android 11 and above) | When you turn on "Unlock with fingerprint", to show the phone's own fingerprint prompt on the lock screen. The phone only tells the app whether it matched; the app never receives fingerprint data |
 
 ### 4. Sharing with third parties
 
@@ -117,7 +121,7 @@ If this policy changes, we will post the new version and its effective date on t
 
 ## 简体中文 {#zh}
 
-**生效日期：2026年11月4日**
+**生效日期：2026年11月17日**
 
 MediaNook（以下简称“本应用”，主屏幕名称为“计算器”）是一款在可正常计算的计算器界面中设有照片和视频保险箱的 Android 应用。它会将您选择的照片和视频从图库中移出，并加密保存在您的设备上。本政策说明本应用处理哪些信息。
 
@@ -126,6 +130,7 @@ MediaNook（以下简称“本应用”，主屏幕名称为“计算器”）�
 - 本应用**没有网络权限**，不会将任何信息发送到设备之外。
 - 无需注册或登录，不使用广告、分析工具或付费功能。
 - 开发者无法接收或查看您的照片、视频、秘密数字、PIN、图案或入侵者照片。
+- 即使开启指纹解锁，指纹也由手机自行验证，本应用不会接收或保存任何指纹信息。
 
 ### 2. 仅保存在设备上的信息
 
@@ -149,6 +154,7 @@ MediaNook（以下简称“本应用”，主屏幕名称为“计算器”）�
 | 媒体管理（可选，Android 12 及以上） | 在您开启“无需确认即可隐藏”时，删除原件时不再每次显示确认对话框 |
 | 相机（可选） | 在您开启“入侵者拍照”时，多次输错后用前置摄像头拍一张照片。照片仅加密保存在设备上 |
 | 呼叫重定向应用角色（可选，Android 10 及以上） | 在您开启“拨号打开”时，若在电话应用中拨打秘密数字，则取消该通话并打开本应用。拨出的号码仅在设备上与秘密数字比对，不会保存或发送；拨打其他号码的通话照常进行 |
+| 生物识别（可选，Android 11 及以上） | 在您开启“用指纹解锁”时，在锁定界面显示手机自带的指纹验证窗口。手机只告知是否匹配，本应用不会接收指纹信息 |
 
 ### 4. 向第三方提供
 
