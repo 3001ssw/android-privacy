@@ -11,9 +11,9 @@ lang: ko
 
 ## 한국어 {#ko}
 
-**시행일: 2026년 12월 14일**
+**시행일: 2026년 12월 16일**
 
-Handsfree Scroll(이하 "앱")은 설거지처럼 손이 젖거나 바쁠 때 화면을 직접 만지지 않고 휴대폰을 쓸 수 있게 해 주는 안드로이드 앱입니다. 전면 카메라로 손 모양을 인식하고, 손을 쥐었다 펴는 동작에 맞춰 다른 앱에 터치와 드래그를 대신 입력합니다. 이 방침은 앱이 어떤 정보를 다루는지 설명합니다.
+Handsfree Scroll(이하 "앱")은 설거지처럼 손이 젖거나 바쁠 때 화면을 직접 만지지 않고 휴대폰을 쓸 수 있게 해 주는 안드로이드 앱입니다. 전면 카메라로 손 모양을 인식하고, 엄지와 검지를 붙였다 떼거나 손을 쥐었다 펴는 동작에 맞춰 다른 앱에 터치와 드래그를 대신 입력합니다. 이 방침은 앱이 어떤 정보를 다루는지 설명합니다.
 
 ### 1. 수집하는 개인정보: 없음
 
@@ -23,9 +23,9 @@ Handsfree Scroll(이하 "앱")은 설거지처럼 손이 젖거나 바쁠 때 �
 
 ### 2. 카메라 영상 처리
 
-- 카메라는 사용자가 앱에서 **시작 버튼을 눌렀을 때만** 켜지고, 종료 버튼이나 알림의 종료 버튼을 누르거나 정해 둔 시간(10분, 30분, 1시간)이 지나면 꺼집니다.
-- 카메라가 켜져 있는 동안에는 "실행 중" 알림이 항상 표시됩니다.
-- 카메라 영상은 **기기 안에서 손의 위치와 모양(편 손, 주먹)을 알아내는 데만** 쓰입니다. 영상은 사진이나 동영상으로 **저장하지 않고, 기기 밖으로 보내지 않으며**, 분석이 끝나면 바로 버려집니다.
+- 카메라는 사용자가 앱에서 **시작 버튼을 눌렀을 때만** 켜지고, 종료 버튼이나 알림의 종료 버튼을 누르거나 정해 둔 시간(10분, 30분, 1시간)이 지나면 꺼집니다. 이렇게 켜져 있는 동안에는 "실행 중" 알림이 항상 표시됩니다.
+- 앱 안의 **"미리 해보기"와 "내 손으로 재기" 화면**에서도 카메라가 켜집니다. 이 화면들은 카메라 화면을 그대로 보여 주며, 화면을 나가면 카메라가 꺼집니다.
+- 카메라 영상은 **기기 안에서 손의 위치와 모양(손가락 관절의 위치, 엄지와 검지 사이 거리, 손가락을 굽힌 정도)을 알아내는 데만** 쓰입니다. 영상은 사진이나 동영상으로 **저장하지 않고, 기기 밖으로 보내지 않으며**, 분석이 끝나면 바로 버려집니다.
 - 얼굴을 인식하거나 사람을 식별하지 않습니다.
 
 ### 3. 접근성 서비스 사용
@@ -42,8 +42,10 @@ Handsfree Scroll(이하 "앱")은 설거지처럼 손이 젖거나 바쁠 때 �
 | 정보 | 용도 |
 | --- | --- |
 | 설정 (언어, 자동 꺼짐 시간, 안내 화면 동의 여부) | 앱 설정을 유지하기 위해 |
+| 인식 방법 (엄지·검지 붙이기 또는 주먹 쥐기) | 고른 방법을 다음 실행에도 쓰기 위해 |
+| 방식별 누름·벌림 기준값과 "내 손으로 재기"로 잰 값인지 여부 | 사용자의 손에 맞춘 기준으로 동작을 판단하기 위해 |
 
-이 정보는 사용자 기기 안에만 저장되며, 앱을 삭제하면 함께 삭제됩니다.
+"내 손으로 재기"는 숫자 두 개(누름, 벌림 기준값)만 저장하며, 손 사진이나 영상은 저장하지 않습니다. 이 정보는 사용자 기기 안에만 저장되며, 앱을 삭제하면 함께 삭제됩니다.
 
 ### 5. 권한과 사용 목적
 
@@ -74,9 +76,9 @@ Handsfree Scroll(이하 "앱")은 설거지처럼 손이 젖거나 바쁠 때 �
 
 ## English {#en}
 
-**Effective date: December 14, 2026**
+**Effective date: December 16, 2026**
 
-Handsfree Scroll ("the app") is an Android app that lets you use your phone without touching the screen when your hands are wet or busy, for example while washing dishes. It recognizes your hand with the front camera and performs taps and drags in other apps when you close and open your hand. This policy explains what information the app handles.
+Handsfree Scroll ("the app") is an Android app that lets you use your phone without touching the screen when your hands are wet or busy, for example while washing dishes. It recognizes your hand with the front camera and performs taps and drags in other apps when you pinch your thumb and index finger together and apart, or close and open your hand. This policy explains what information the app handles.
 
 ### 1. Personal information we collect: none
 
@@ -86,9 +88,9 @@ Handsfree Scroll ("the app") is an Android app that lets you use your phone with
 
 ### 2. Camera images
 
-- The camera turns on **only when you press the Start button** in the app. It turns off when you press Stop (in the app or in the notification) or when the time you chose (10 minutes, 30 minutes, or 1 hour) runs out.
-- While the camera is on, a "running" notification is always shown.
-- Camera images are used **only to find the position and shape of your hand (open palm or fist) on the device**. They are **never saved as photos or videos and never sent off the device**, and each image is discarded as soon as it has been analyzed.
+- The camera turns on **only when you press the Start button** in the app. It turns off when you press Stop (in the app or in the notification) or when the time you chose (10 minutes, 30 minutes, or 1 hour) runs out. While it is on this way, a "running" notification is always shown.
+- The camera also turns on in the app's **"Try it out" and "Measure with my hand" screens**. These screens show the camera view, and the camera turns off when you leave them.
+- Camera images are used **only to find the position and shape of your hand (where your finger joints are, the distance between your thumb and index finger, and how far your fingers are bent) on the device**. They are **never saved as photos or videos and never sent off the device**, and each image is discarded as soon as it has been analyzed.
 - The app does not recognize faces or identify people.
 
 ### 3. Use of the accessibility service
@@ -105,8 +107,10 @@ The app **does not read screen contents** through the accessibility service, and
 | Information | Purpose |
 | --- | --- |
 | Settings (language, auto-off time, whether you agreed to the notice screen) | To keep your settings |
+| Recognition method (pinch thumb and index finger, or make a fist) | To use the method you chose the next time |
+| Press and open thresholds for each method, and whether they were set with "Measure with my hand" | To judge your gestures with thresholds that fit your hand |
 
-This information is stored only on your device and is deleted when you uninstall the app.
+"Measure with my hand" saves only two numbers (the press and open thresholds); no photos or videos of your hand are saved. This information is stored only on your device and is deleted when you uninstall the app.
 
 ### 5. Permissions and why they are used
 
@@ -137,9 +141,9 @@ If this policy changes, we will post the new version and its effective date on t
 
 ## 简体中文 {#zh-hans}
 
-**生效日期：2026年12月14日**
+**生效日期：2026年12月16日**
 
-Handsfree Scroll（以下简称“本应用”）是一款 Android 应用，在洗碗等手湿或不方便的时候，让您无需触摸屏幕即可使用手机。本应用通过前置摄像头识别手部，并根据握拳和张开手的动作，在其他应用中代为执行点击和拖动。本政策说明本应用处理哪些信息。
+Handsfree Scroll（以下简称“本应用”）是一款 Android 应用，在洗碗等手湿或不方便的时候，让您无需触摸屏幕即可使用手机。本应用通过前置摄像头识别手部，并根据拇指与食指捏合再分开、或握拳再张开的动作，在其他应用中代为执行点击和拖动。本政策说明本应用处理哪些信息。
 
 ### 1. 我们收集的个人信息：无
 
@@ -149,9 +153,9 @@ Handsfree Scroll（以下简称“本应用”）是一款 Android 应用，在�
 
 ### 2. 摄像头画面的处理
 
-- 只有在您于应用中**按下“开始”按钮时**，摄像头才会开启。按下“停止”按钮（应用内或通知中），或到达您设定的时间（10分钟、30分钟、1小时）后，摄像头将关闭。
-- 摄像头开启期间，会一直显示“运行中”通知。
-- 摄像头画面**仅用于在设备上识别手的位置和形状（张开的手掌或拳头）**。画面**不会保存为照片或视频，也不会发送到设备之外**，分析完成后立即丢弃。
+- 只有在您于应用中**按下“开始”按钮时**，摄像头才会开启。按下“停止”按钮（应用内或通知中），或到达您设定的时间（10分钟、30分钟、1小时）后，摄像头将关闭。以这种方式开启期间，会一直显示“运行中”通知。
+- 在应用内的**“试一试”和“用自己的手测量”页面**中，摄像头也会开启。这些页面会直接显示摄像头画面，离开页面后摄像头即关闭。
+- 摄像头画面**仅用于在设备上识别手的位置和形状（手指关节的位置、拇指与食指之间的距离、手指弯曲的程度）**。画面**不会保存为照片或视频，也不会发送到设备之外**，分析完成后立即丢弃。
 - 本应用不进行人脸识别，也不识别个人身份。
 
 ### 3. 无障碍服务的使用
@@ -168,8 +172,10 @@ Handsfree Scroll（以下简称“本应用”）是一款 Android 应用，在�
 | 信息 | 用途 |
 | --- | --- |
 | 设置（语言、自动关闭时间、是否已同意说明页面） | 用于保留您的设置 |
+| 识别方式（拇指与食指捏合，或握拳） | 下次启动时继续使用您选择的方式 |
+| 各方式的按下与张开基准值，以及是否由“用自己的手测量”得出 | 按照适合您手部的基准判断手势 |
 
-这些信息仅保存在您的设备上，卸载本应用后将一并删除。
+“用自己的手测量”只保存两个数值（按下与张开基准值），不保存手部照片或视频。这些信息仅保存在您的设备上，卸载本应用后将一并删除。
 
 ### 5. 权限及用途
 
@@ -200,9 +206,9 @@ Handsfree Scroll（以下简称“本应用”）是一款 Android 应用，在�
 
 ## 繁體中文 {#zh-hant}
 
-**生效日期：2026年12月14日**
+**生效日期：2026年12月16日**
 
-Handsfree Scroll（以下簡稱「本應用程式」）是一款 Android 應用程式，在洗碗等手濕或不方便的時候，讓您無需觸碰螢幕即可使用手機。本應用程式透過前置鏡頭辨識手部，並根據握拳和張開手的動作，在其他應用程式中代為執行點按和拖曳。本政策說明本應用程式處理哪些資訊。
+Handsfree Scroll（以下簡稱「本應用程式」）是一款 Android 應用程式，在洗碗等手濕或不方便的時候，讓您無需觸碰螢幕即可使用手機。本應用程式透過前置鏡頭辨識手部，並根據拇指與食指捏合再分開、或握拳再張開的動作，在其他應用程式中代為執行點按和拖曳。本政策說明本應用程式處理哪些資訊。
 
 ### 1. 我們蒐集的個人資料：無
 
@@ -212,9 +218,9 @@ Handsfree Scroll（以下簡稱「本應用程式」）是一款 Android 應用�
 
 ### 2. 鏡頭畫面的處理
 
-- 只有在您於應用程式中**按下「開始」按鈕時**，鏡頭才會開啟。按下「停止」按鈕（應用程式內或通知中），或到達您設定的時間（10分鐘、30分鐘、1小時）後，鏡頭將關閉。
-- 鏡頭開啟期間，會一直顯示「執行中」通知。
-- 鏡頭畫面**僅用於在裝置上辨識手的位置和形狀（張開的手掌或拳頭）**。畫面**不會儲存為相片或影片，也不會傳送到裝置之外**，分析完成後立即捨棄。
+- 只有在您於應用程式中**按下「開始」按鈕時**，鏡頭才會開啟。按下「停止」按鈕（應用程式內或通知中），或到達您設定的時間（10分鐘、30分鐘、1小時）後，鏡頭將關閉。以這種方式開啟期間，會一直顯示「執行中」通知。
+- 在應用程式內的**「試試看」和「用自己的手測量」頁面**中，鏡頭也會開啟。這些頁面會直接顯示鏡頭畫面，離開頁面後鏡頭即關閉。
+- 鏡頭畫面**僅用於在裝置上辨識手的位置和形狀（手指關節的位置、拇指與食指之間的距離、手指彎曲的程度）**。畫面**不會儲存為相片或影片，也不會傳送到裝置之外**，分析完成後立即捨棄。
 - 本應用程式不進行臉部辨識，也不辨識個人身分。
 
 ### 3. 無障礙服務的使用
@@ -231,8 +237,10 @@ Handsfree Scroll（以下簡稱「本應用程式」）是一款 Android 應用�
 | 資訊 | 用途 |
 | --- | --- |
 | 設定（語言、自動關閉時間、是否已同意說明頁面） | 用於保留您的設定 |
+| 辨識方式（拇指與食指捏合，或握拳） | 下次啟動時繼續使用您選擇的方式 |
+| 各方式的按下與張開基準值，以及是否由「用自己的手測量」得出 | 依照適合您手部的基準判斷手勢 |
 
-這些資訊僅儲存在您的裝置上，解除安裝本應用程式後將一併刪除。
+「用自己的手測量」只儲存兩個數值（按下與張開基準值），不儲存手部相片或影片。這些資訊僅儲存在您的裝置上，解除安裝本應用程式後將一併刪除。
 
 ### 5. 權限及用途
 
