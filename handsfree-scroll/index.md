@@ -44,6 +44,7 @@ Handsfree Scroll(이하 "앱")은 설거지처럼 손이 젖거나 바쁠 때 �
 | 설정 (언어, 자동 꺼짐 시간, 안내 화면 동의 여부) | 앱 설정을 유지하기 위해 |
 | 인식 방법 (엄지·검지 붙이기 또는 주먹 쥐기) | 고른 방법을 다음 실행에도 쓰기 위해 |
 | 방식별 누름·벌림 기준값과 "내 손으로 재기"로 잰 값인지 여부 | 사용자의 손에 맞춘 기준으로 동작을 판단하기 위해 |
+| 커서 모양 (누르기 전 색, 누를 때 색, 크기) | 고른 커서 모양을 다음 실행에도 쓰기 위해 |
 
 "내 손으로 재기"는 숫자 두 개(누름, 벌림 기준값)만 저장하며, 손 사진이나 영상은 저장하지 않습니다. 이 정보는 사용자 기기 안에만 저장되며, 앱을 삭제하면 함께 삭제됩니다.
 
@@ -109,6 +110,7 @@ The app **does not read screen contents** through the accessibility service, and
 | Settings (language, auto-off time, whether you agreed to the notice screen) | To keep your settings |
 | Recognition method (pinch thumb and index finger, or make a fist) | To use the method you chose the next time |
 | Press and open thresholds for each method, and whether they were set with "Measure with my hand" | To judge your gestures with thresholds that fit your hand |
+| Cursor look (color before press, color while pressing, size) | To use the cursor look you chose the next time |
 
 "Measure with my hand" saves only two numbers (the press and open thresholds); no photos or videos of your hand are saved. This information is stored only on your device and is deleted when you uninstall the app.
 
@@ -174,6 +176,7 @@ Handsfree Scroll（以下简称“本应用”）是一款 Android 应用，在�
 | 设置（语言、自动关闭时间、是否已同意说明页面） | 用于保留您的设置 |
 | 识别方式（拇指与食指捏合，或握拳） | 下次启动时继续使用您选择的方式 |
 | 各方式的按下与张开基准值，以及是否由“用自己的手测量”得出 | 按照适合您手部的基准判断手势 |
+| 光标样式（按下前颜色、按下时颜色、大小） | 下次启动时继续使用您选择的光标样式 |
 
 “用自己的手测量”只保存两个数值（按下与张开基准值），不保存手部照片或视频。这些信息仅保存在您的设备上，卸载本应用后将一并删除。
 
@@ -239,6 +242,7 @@ Handsfree Scroll（以下簡稱「本應用程式」）是一款 Android 應用�
 | 設定（語言、自動關閉時間、是否已同意說明頁面） | 用於保留您的設定 |
 | 辨識方式（拇指與食指捏合，或握拳） | 下次啟動時繼續使用您選擇的方式 |
 | 各方式的按下與張開基準值，以及是否由「用自己的手測量」得出 | 依照適合您手部的基準判斷手勢 |
+| 游標樣式（按下前顏色、按下時顏色、大小） | 下次啟動時繼續使用您選擇的游標樣式 |
 
 「用自己的手測量」只儲存兩個數值（按下與張開基準值），不儲存手部相片或影片。這些資訊僅儲存在您的裝置上，解除安裝本應用程式後將一併刪除。
 
