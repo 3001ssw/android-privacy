@@ -33,7 +33,7 @@ Handsfree Scroll(이하 "앱")은 설거지처럼 손이 젖거나 바쁠 때 �
 앱은 Android 접근성 서비스 API를 아래 목적에만 사용합니다.
 
 - 사용자가 손동작으로 지시한 위치에 **터치와 드래그를 대신 입력**하기 위해
-- 손의 위치를 보여 주는 **노란 점(커서)을 화면 위에 표시**하기 위해
+- 손의 위치를 보여 주는 **커서(기본은 노란 점)를 화면 위에 표시**하기 위해
 
 앱은 접근성 서비스로 **화면 내용을 읽지 않으며**, 다른 앱의 글자, 입력 내용, 알림, 사용 기록을 수집하거나 저장하지 않습니다.
 
@@ -43,10 +43,10 @@ Handsfree Scroll(이하 "앱")은 설거지처럼 손이 젖거나 바쁠 때 �
 | --- | --- |
 | 설정 (언어, 자동 꺼짐 시간, 안내 화면 동의 여부) | 앱 설정을 유지하기 위해 |
 | 인식 방법 (엄지·검지 붙이기 또는 주먹 쥐기) | 고른 방법을 다음 실행에도 쓰기 위해 |
-| 방식별 누름·벌림 기준값과 "내 손으로 재기"로 잰 값인지 여부 | 사용자의 손에 맞춘 기준으로 동작을 판단하기 위해 |
-| 커서 모양 (누르기 전 색, 누를 때 색, 크기) | 고른 커서 모양을 다음 실행에도 쓰기 위해 |
+| 방식별 누름 인식·누름 준비 기준값과 그 값의 출처 (기본값, "내 손으로 재기"로 잰 값, 직접 고른 값) | 사용자의 손에 맞춘 기준으로 동작을 판단하기 위해 |
+| 커서 모양 (누르기 전 색, 누를 때 색, 모양, 크기) | 고른 커서 모양을 다음 실행에도 쓰기 위해 |
 
-"내 손으로 재기"는 숫자 두 개(누름, 벌림 기준값)만 저장하며, 손 사진이나 영상은 저장하지 않습니다. 이 정보는 사용자 기기 안에만 저장되며, 앱을 삭제하면 함께 삭제됩니다.
+"내 손으로 재기"는 숫자 두 개(누름 인식, 누름 준비 기준값)만 저장하며, 손 사진이나 영상은 저장하지 않습니다. 이 정보는 사용자 기기 안에만 저장되며, 앱을 삭제하면 함께 삭제됩니다.
 
 ### 5. 권한과 사용 목적
 
@@ -99,7 +99,7 @@ Handsfree Scroll ("the app") is an Android app that lets you use your phone with
 The app uses the Android Accessibility Service API only to:
 
 - **Perform taps and drags** at the position you point to with your hand
-- **Show a yellow dot (cursor)** on the screen that marks where your hand is pointing
+- **Show a cursor (a yellow dot by default)** on the screen that marks where your hand is pointing
 
 The app **does not read screen contents** through the accessibility service, and does not collect or store text, input, notifications, or usage history from other apps.
 
@@ -109,10 +109,10 @@ The app **does not read screen contents** through the accessibility service, and
 | --- | --- |
 | Settings (language, auto-off time, whether you agreed to the notice screen) | To keep your settings |
 | Recognition method (pinch thumb and index finger, or make a fist) | To use the method you chose the next time |
-| Press and open thresholds for each method, and whether they were set with "Measure with my hand" | To judge your gestures with thresholds that fit your hand |
-| Cursor look (color before press, color while pressing, size) | To use the cursor look you chose the next time |
+| Press and ready-to-press thresholds for each method, and where they came from (default, "Measure with my hand", or picked by you) | To judge your gestures with thresholds that fit your hand |
+| Cursor look (color before press, color while pressing, shape, size) | To use the cursor look you chose the next time |
 
-"Measure with my hand" saves only two numbers (the press and open thresholds); no photos or videos of your hand are saved. This information is stored only on your device and is deleted when you uninstall the app.
+"Measure with my hand" saves only two numbers (the press and ready-to-press thresholds); no photos or videos of your hand are saved. This information is stored only on your device and is deleted when you uninstall the app.
 
 ### 5. Permissions and why they are used
 
@@ -165,7 +165,7 @@ Handsfree Scroll（以下简称“本应用”）是一款 Android 应用，在�
 本应用仅将 Android 无障碍服务 API 用于以下目的：
 
 - 在您用手势指示的位置**代为执行点击和拖动**
-- 在屏幕上**显示表示手部位置的黄色圆点（光标）**
+- 在屏幕上**显示表示手部位置的光标（默认为黄色圆点）**
 
 本应用**不会通过无障碍服务读取屏幕内容**，也不会收集或保存其他应用中的文字、输入内容、通知或使用记录。
 
@@ -175,10 +175,10 @@ Handsfree Scroll（以下简称“本应用”）是一款 Android 应用，在�
 | --- | --- |
 | 设置（语言、自动关闭时间、是否已同意说明页面） | 用于保留您的设置 |
 | 识别方式（拇指与食指捏合，或握拳） | 下次启动时继续使用您选择的方式 |
-| 各方式的按下与张开基准值，以及是否由“用自己的手测量”得出 | 按照适合您手部的基准判断手势 |
-| 光标样式（按下前颜色、按下时颜色、大小） | 下次启动时继续使用您选择的光标样式 |
+| 各方式的按下判定与按下准备基准值，以及其来源（默认值、“用自己的手测量”得出或自行选择） | 按照适合您手部的基准判断手势 |
+| 光标样式（按下前颜色、按下时颜色、形状、大小） | 下次启动时继续使用您选择的光标样式 |
 
-“用自己的手测量”只保存两个数值（按下与张开基准值），不保存手部照片或视频。这些信息仅保存在您的设备上，卸载本应用后将一并删除。
+“用自己的手测量”只保存两个数值（按下判定与按下准备基准值），不保存手部照片或视频。这些信息仅保存在您的设备上，卸载本应用后将一并删除。
 
 ### 5. 权限及用途
 
@@ -231,7 +231,7 @@ Handsfree Scroll（以下簡稱「本應用程式」）是一款 Android 應用�
 本應用程式僅將 Android 無障礙服務 API 用於以下目的：
 
 - 在您用手勢指示的位置**代為執行點按和拖曳**
-- 在螢幕上**顯示表示手部位置的黃色圓點（游標）**
+- 在螢幕上**顯示表示手部位置的游標（預設為黃色圓點）**
 
 本應用程式**不會透過無障礙服務讀取螢幕內容**，也不會蒐集或儲存其他應用程式中的文字、輸入內容、通知或使用紀錄。
 
@@ -241,10 +241,10 @@ Handsfree Scroll（以下簡稱「本應用程式」）是一款 Android 應用�
 | --- | --- |
 | 設定（語言、自動關閉時間、是否已同意說明頁面） | 用於保留您的設定 |
 | 辨識方式（拇指與食指捏合，或握拳） | 下次啟動時繼續使用您選擇的方式 |
-| 各方式的按下與張開基準值，以及是否由「用自己的手測量」得出 | 依照適合您手部的基準判斷手勢 |
-| 游標樣式（按下前顏色、按下時顏色、大小） | 下次啟動時繼續使用您選擇的游標樣式 |
+| 各方式的按下判定與按下準備基準值，以及其來源（預設值、「用自己的手測量」得出或自行選擇） | 依照適合您手部的基準判斷手勢 |
+| 游標樣式（按下前顏色、按下時顏色、形狀、大小） | 下次啟動時繼續使用您選擇的游標樣式 |
 
-「用自己的手測量」只儲存兩個數值（按下與張開基準值），不儲存手部相片或影片。這些資訊僅儲存在您的裝置上，解除安裝本應用程式後將一併刪除。
+「用自己的手測量」只儲存兩個數值（按下判定與按下準備基準值），不儲存手部相片或影片。這些資訊僅儲存在您的裝置上，解除安裝本應用程式後將一併刪除。
 
 ### 5. 權限及用途
 
