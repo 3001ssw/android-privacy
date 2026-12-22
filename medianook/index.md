@@ -11,13 +11,14 @@ lang: ko
 
 ## 한국어 {#ko}
 
-**시행일: 2026년 11월 17일**
+**시행일: 2026년 12월 22일**
 
 MediaNook(이하 "앱", 홈 화면 이름은 "계산기")은 실제로 계산되는 계산기 화면 안에 사진·동영상 보관함을 둔 안드로이드 앱입니다. 사용자가 고른 사진·동영상을 갤러리에서 옮겨 기기 안에 암호화해 보관합니다. 이 방침은 앱이 어떤 정보를 다루는지 설명합니다.
 
 ### 1. 수집하는 개인정보: 없음
 
 - 앱은 **인터넷 권한이 없어** 어떤 정보도 기기 밖으로 보내지 않습니다.
+- 사용자가 직접 '공유'를 고를 때만, 고른 사진·동영상이 사용자가 고른 다른 앱으로 갑니다(4장).
 - 회원가입·로그인이 없고, 광고·분석 도구나 결제를 쓰지 않습니다.
 - 개발자는 사용자의 사진·동영상, 비밀 숫자·PIN·패턴, 침입자 사진을 받거나 볼 수 없습니다.
 - 지문으로 열기를 켜도 지문은 휴대폰이 직접 확인하며, 앱은 지문 정보를 받거나 저장하지 않습니다.
@@ -50,6 +51,8 @@ SD 카드에 저장하도록 만든 폴더는 원본 파일만 SD 카드의 앱 
 
 개인정보를 제3자에게 제공하거나 판매하지 않습니다. 사용자가 사진을 '갤러리로 꺼내기'하면 그 사진은 암호화가 풀린 상태로 기기의 갤러리에 다시 저장됩니다.
 
+사용자가 보관함에서 사진·동영상을 골라 '공유'를 누르면, 경고 창을 거친 뒤 휴대폰의 공유 창이 열리고 사용자가 고른 앱(메신저 등)으로 고른 사진·동영상만 보내집니다. 이때 사진·동영상은 암호화가 풀린 상태로 받는 앱에 넘어가며, 그 뒤에는 받는 앱의 개인정보처리방침이 적용됩니다. 보낸 사진·동영상은 받는 앱과 그 앱의 기록·백업에 남고, 이 앱에서 지우거나 이 앱을 삭제해도 지워지지 않습니다. 앱은 공유를 위해 암호화를 푼 임시 파일을 만들지 않고, 받는 앱에는 고른 파일만 잠깐(최대 10분) 읽을 수 있게 합니다. 앱이 스스로 보내거나 따로 모으는 정보는 없습니다.
+
 ### 5. 아동
 
 앱은 아동을 대상으로 하지 않으며, 아동의 개인정보를 수집하지 않습니다.
@@ -66,13 +69,14 @@ SD 카드에 저장하도록 만든 폴더는 원본 파일만 SD 카드의 앱 
 
 ## English {#en}
 
-**Effective date: November 17, 2026**
+**Effective date: December 22, 2026**
 
 MediaNook ("the app", shown on the home screen as "Calculator") is an Android app with a photo and video vault inside a working calculator. It moves the photos and videos you choose out of your gallery and keeps them encrypted on your device. This policy explains what information the app handles.
 
 ### 1. Personal information we collect: none
 
 - The app has **no internet permission** and sends no information off your device.
+- Only when you choose "Share" yourself do the photos and videos you picked go to another app that you pick (section 4).
 - There is no sign-up or login, and the app uses no ads, analytics tools, or payments.
 - The developer cannot receive or view your photos, videos, secret number, PIN, pattern, or intruder photos.
 - If you turn on fingerprint unlock, your phone checks the fingerprint itself; the app never receives or stores fingerprint data.
@@ -105,6 +109,8 @@ For folders you choose to keep on an SD card, only the original files are stored
 
 We do not share or sell personal information. When you restore a photo to the gallery, it is saved back to your device's gallery unencrypted.
 
+When you pick photos or videos in the vault and tap "Share", a warning appears first, then your phone's share sheet opens, and only the items you picked are sent to the app you choose (such as a messenger). They are passed to that app unencrypted, and from then on that app's privacy policy applies. What you send stays in the receiving app, in its history and backups, and is not removed by deleting it here or uninstalling this app. The app makes no decrypted temporary file for sharing, and lets the receiving app read only the files you picked, for a short time (at most 10 minutes). The app never sends or collects any information on its own.
+
 ### 5. Children
 
 The app is not directed at children and does not collect children's personal information.
@@ -121,13 +127,14 @@ If this policy changes, we will post the new version and its effective date on t
 
 ## 简体中文 {#zh}
 
-**生效日期：2026年11月17日**
+**生效日期：2026年12月22日**
 
 MediaNook（以下简称“本应用”，主屏幕名称为“计算器”）是一款在可正常计算的计算器界面中设有照片和视频保险箱的 Android 应用。它会将您选择的照片和视频从图库中移出，并加密保存在您的设备上。本政策说明本应用处理哪些信息。
 
 ### 1. 我们收集的个人信息：无
 
 - 本应用**没有网络权限**，不会将任何信息发送到设备之外。
+- 只有在您亲自选择“分享”时，您选中的照片和视频才会发送到您选择的其他应用（见第 4 节）。
 - 无需注册或登录，不使用广告、分析工具或付费功能。
 - 开发者无法接收或查看您的照片、视频、秘密数字、PIN、图案或入侵者照片。
 - 即使开启指纹解锁，指纹也由手机自行验证，本应用不会接收或保存任何指纹信息。
@@ -159,6 +166,8 @@ MediaNook（以下简称“本应用”，主屏幕名称为“计算器”）�
 ### 4. 向第三方提供
 
 我们不会向第三方提供或出售个人信息。当您将照片移回图库时，该照片会以未加密状态重新保存到设备图库。
+
+当您在保险箱中选择照片或视频并点按“分享”时，会先显示警告，然后打开手机的分享面板，只有您选中的内容会发送到您选择的应用（如聊天应用）。这些内容会以未加密状态交给接收的应用，此后适用该应用的隐私政策。发送的照片和视频会保留在接收的应用及其记录和备份中，在本应用中删除或卸载本应用都不会将其删除。本应用分享时不会生成解密后的临时文件，只允许接收的应用在短时间内（最多 10 分钟）读取您选中的文件。本应用不会自行发送或收集任何信息。
 
 ### 5. 儿童
 
